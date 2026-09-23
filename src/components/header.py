@@ -10,4 +10,16 @@ def header_home():
         <h1 style='text-align:center; color:#E0E3FF; font-family: Climate Crisis, sans-serif; font-size: 3.5rem;'>Snap <br/> Class</h1>
     </div>
     """, unsafe_allow_html=True)
+
+
+def header_dashboard():
+
+    logo_url = "https://snapclass-landing-page-theta.vercel.app/static/img/logo.png"
+
+    st.markdown(f"""
+    <div style="display: flex; align-items: center; justify-content: center; gap:10px">
+        <img src='{logo_url}' style='height:85px;'/>
+        <h2 style='text-align:left; color:#5865F2; font-family: Climate Crisis, sans-serif; font-size: 3.5rem;'>Snap <br/> Class</h1>
+    </div>
+    """, unsafe_allow_html=True)
     
