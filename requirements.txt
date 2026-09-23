@@ -18,4 +18,4 @@ pillow
 
 
 librosa
-resemblyze
+Resemblyzer
